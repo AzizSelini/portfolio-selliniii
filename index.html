@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Aziz Sellini - Portfolio</title>
+    <meta name="description" content="Portfolio de Mohamed Aziz Sellini - Consultant Fonctionnel SAP & Designer UX/UI">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo" id="nav-logo">Mohamed Aziz</div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#skills">Compétences</a></li>
+                    <li><a href="#experience">Expérience</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        
+        <div class="hero-content">
+            <h1 id="hero-title">Mohamed Aziz Sellini</h1>
+            <p id="hero-subtitle">Consultant Fonctionnel SAP & Designer UX/UI</p>
+            <a href="#contact" class="cta-button">Collaborons ensemble</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-white">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>À propos de moi</h2>
+                <p>Découvrez mon parcours et ma passion pour la technologie</p>
+            </div>
+            
+            <div class="about-content fade-in">
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="Mohamed Aziz Sellini" class="profile-image" id="profile-image">
+                </div>
+                
+                <div class="about-text">
+                    <h3 id="about-title">Consultant Fonctionnel & Designer UX/UI</h3>
+                    <div id="about-description">
+                        <p>
+                            Passionné et méticuleux, je combine expertise en consulting fonctionnel et design UX/UI pour créer des solutions innovantes et centrées sur l'utilisateur.
+                        </p>
+                    </div>
+                    <div class="contact-info-inline" id="contact-info-inline">
+                        <!-- Les informations de contact seront chargées dynamiquement -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-gray">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Compétences</h2>
+                <p>Un aperçu de mes expertises techniques et fonctionnelles</p>
+            </div>
+            
+            <div class="skills-grid" id="skills-grid">
+                <!-- Les compétences seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-white">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Expérience Professionnelle</h2>
+                <p>Mon parcours professionnel et les projets qui m'ont façonné</p>
+            </div>
+            
+            <!-- Filter buttons -->
+            <div class="experience-filters fade-in">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="pro">Professionnelles</button>
+                <button class="filter-btn" data-filter="perso">Personnelles</button>
+            </div>
+            
+            <div class="timeline" id="timeline">
+                <!-- Les expériences seront chargées dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-gray">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Mes Projets</h2>
+                <p>Découvrez les applications et projets que j'ai développés</p>
+            </div>
+            
+            <div class="projects-grid" id="projects-grid">
+                <!-- Les projets seront chargés dynamiquement -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-white">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Contactez-moi</h2>
+                <p>Discutons de vos projets et collaborons ensemble</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <h3>Informations de contact</h3>
+                    <div id="contact-items">
+                        <!-- Les informations de contact seront chargées dynamiquement -->
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in">
+                    <h3>Envoyez-moi un message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links" id="social-links">
+                <!-- Les liens sociaux seront chargés dynamiquement -->
+            </div>
+            <p>&copy; 2025 Mohamed Aziz Sellini. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data/portfolio-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
